@@ -14,7 +14,7 @@ public class LinearS {
         if (index == -1) {
             System.out.println("Not found");
         } else {
-            System.out.println("Key is at index:-"+index);
+            System.out.println("Key is at index:- "+index);
         }
 
     }
