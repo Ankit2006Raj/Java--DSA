@@ -29,6 +29,5 @@ public class calculatorswitch {
                 System.out.println("Invalid operation");
                 break;
         }
-        sc.close();
     }
 }

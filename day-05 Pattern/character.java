@@ -3,7 +3,7 @@ public class character {
         char ch='A';
         for(int line=1; line<=5;line++){
             for(int character=1; character<=line; character++){
-                System.out.print(ch);
+                System.out.print(ch+" ");
                 ch++;
             }
             System.out.println();
