@@ -1,9 +1,6 @@
 import java.util.*;
 
 public class parameter1 {
-    public static void printHelloWorld() {
-        System.out.println("Hello World");
-    }
 
     public static void calculatesum(int a, int b) {
         
